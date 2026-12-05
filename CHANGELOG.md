@@ -1,5 +1,14 @@
 # Mixmax changelog (since forking)
 
+## 1.8.9
+
+* fix(deps): bump faye to ^1.5.1, which pulls in faye-websocket 0.12.0 and websocket-driver 0.8.3 (closes the websocket-driver advisories, e.g. GHSA-v36f-rjg3-3v46, GHSA-pgmr-8h6h-x8vv, GHSA-mxfr-rg9v-vp3c)
+* engines: node >=14 (required by faye 1.5.x)
+
+## 1.8.8
+
+* published from master (2024-12-16); package.json and lib/VERSION.js were not bumped at the time
+
 ## 1.8.7
 
 * fix: don't throw `request` exception if promise is already resolved #e46f9bd
